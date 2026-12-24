@@ -5,7 +5,7 @@ description: Checks whether the tools and apps in a guide, course, workbook or h
 
 # Is My Guide Out of Date?
 
-A Claude skill by [xolovetee](https://xolovetee.com).
+A Claude skill by [xolovetee](https://xolovetee.com/?utm_source=github&utm_medium=readme&utm_campaign=is-my-guide-out-of-date).
 
 Apps move buttons and rename things without telling anyone. Your customer finds out in the middle of step 4. This finds out first.
 
